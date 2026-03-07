@@ -140,3 +140,7 @@ todo-api/
 **Farid Chalan Anzualdo**  
 📧 faridchalan02@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/farid-chalan-anzualdo-659955244)
+
+**Git hub**  
+Frontend - https://github.com/FaridCh02/Todo-frontend
+
